@@ -14842,6 +14842,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 486.41 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 486.41 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9617a52-18c4-4c39-8c6c-e7190d242489")
 		)
@@ -14924,7 +14946,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C77177"
+		(property "LCSC" "C77177"
+			(at 438.15 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 438.15 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 438.15 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -15106,6 +15150,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 55.88 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 55.88 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9669b024-dd80-4fbc-9768-58d043b54728")
 		)
@@ -15264,7 +15330,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 533.4 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 533.4 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 533.4 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -15346,6 +15434,39 @@
 		)
 		(property "Description" "Ferrite bead"
 			(at 421.64 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76814"
+			(at 421.64 222.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 421.64 222.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 421.64 222.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15512,7 +15633,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 275.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 275.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 275.59 90)
 			(hide yes)
 			(show_name no)
@@ -15684,7 +15827,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C844918"
+		(property "LCSC" "C844918"
+			(at 521.97 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 521.97 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 521.97 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -15774,7 +15939,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 290.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 290.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 290.83 90)
 			(hide yes)
 			(show_name no)
@@ -15834,7 +16021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x11_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical"
 			(at 96.52 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -15857,6 +16044,28 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x11, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 96.52 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 96.52 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 96.52 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -15976,7 +16185,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 245.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 245.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 245.11 90)
 			(hide yes)
 			(show_name no)
@@ -16069,6 +16300,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 353.06 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 353.06 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be320e6f-2750-453b-9d43-f9b3f5f97e24")
 		)
@@ -16139,6 +16392,28 @@
 			)
 		)
 		(property "Description" "USB Power-Only 6P Type-C Receptacle connector"
+			(at 54.61 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 54.61 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 54.61 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -16246,7 +16521,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C29936"
+		(property "LCSC" "C29936"
+			(at 365.76 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 365.76 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 365.76 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -16336,7 +16633,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 284.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 284.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 284.48 90)
 			(hide yes)
 			(show_name no)
@@ -16505,6 +16824,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 199.39 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 199.39 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "1043d510-b1d4-45d6-a7c0-76cdf2ea11bb")
 		)
@@ -16631,6 +16972,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "08317f96-97b5-4fe8-ba25-05a350cf9b5f")
 		)
@@ -16713,7 +17076,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 377.19 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 377.19 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 377.19 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -16804,7 +17189,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 429.26 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 429.26 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 429.26 256.54 90)
 			(hide yes)
 			(show_name no)
@@ -16972,7 +17379,29 @@
 				)
 			)
 		)
-		(property "LSCS" "C2907044"
+		(property "LCSC" "C2907044"
+			(at 76.2 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 76.2 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 76.2 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -17063,7 +17492,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 417.83 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 417.83 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 417.83 336.55 90)
 			(hide yes)
 			(show_name no)
@@ -17246,6 +17697,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 501.65 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 501.65 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d98d5ce-35db-442f-b7cd-4cf8c0c5b274")
 		)
@@ -17406,7 +17879,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 175.26 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 175.26 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 175.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -17575,7 +18070,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C85979"
+		(property "LCSC" "C85979"
+			(at 535.94 342.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 535.94 342.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 535.94 342.9 90)
 			(hide yes)
 			(show_name no)
@@ -17743,7 +18260,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 261.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 261.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 261.62 90)
 			(hide yes)
 			(show_name no)
@@ -17833,7 +18372,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 260.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 260.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -17914,6 +18475,28 @@
 			)
 		)
 		(property "Description" "500mA, Adjustable, Ultralow Noise, Ultrahigh PSRR Linear Regulator, MSOP-12"
+			(at 199.39 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 199.39 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 199.39 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18039,7 +18622,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C3855387"
+		(property "LCSC" "C3855387"
+			(at 455.93 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 455.93 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 455.93 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -18132,7 +18737,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C23185"
+		(property "LCSC" "C23185"
+			(at 147.32 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 147.32 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 147.32 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -18225,7 +18852,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C92361"
+		(property "LCSC" "C92361"
+			(at 187.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 187.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18307,6 +18956,39 @@
 		)
 		(property "Description" "Ferrite bead"
 			(at 350.52 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76814"
+			(at 350.52 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 350.52 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 350.52 223.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18398,7 +19080,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1518204"
+		(property "LCSC" "C1518204"
+			(at 372.11 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 372.11 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 372.11 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -18491,7 +19195,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C3855387"
+		(property "LCSC" "C3855387"
+			(at 392.43 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 392.43 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 392.43 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -18582,6 +19308,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C76814"
+			(at 356.87 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 356.87 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 356.87 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ee7cc021-9d42-46a0-93be-9c7a8cdbff2c")
 		)
@@ -18662,6 +19421,28 @@
 			)
 		)
 		(property "LCSC" "C2933200"
+			(at 181.61 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 181.61 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 181.61 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -18829,7 +19610,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C844918"
+		(property "LCSC" "C844918"
+			(at 261.62 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 261.62 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 261.62 256.54 90)
 			(hide yes)
 			(show_name no)
@@ -18922,7 +19725,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C844918"
+		(property "LCSC" "C844918"
+			(at 508 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 508 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 508 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -19093,7 +19918,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 434.34 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 434.34 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 434.34 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -19186,7 +20033,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 378.46 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 378.46 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 378.46 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -19355,6 +20224,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C76814"
+			(at 349.25 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 349.25 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 349.25 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c6b39a07-ba34-457f-85c4-301bc953d3ba")
 		)
@@ -19437,7 +20339,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C77177"
+		(property "LCSC" "C77177"
+			(at 379.73 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 379.73 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 379.73 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -19598,6 +20522,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 289.56 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C327424"
+			(at 289.56 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 289.56 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 289.56 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -19769,7 +20726,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C281775"
+		(property "LCSC" "C281775"
+			(at 372.11 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 372.11 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 372.11 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -19859,7 +20838,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 276.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 276.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 276.86 90)
 			(hide yes)
 			(show_name no)
@@ -19952,7 +20953,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C882580"
+		(property "LCSC" "C882580"
+			(at 359.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 359.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 359.41 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -20056,6 +21079,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 128.27 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 128.27 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f4d6b5cc-77e0-4532-9cf6-b08d5bc5cb91")
 		)
@@ -20135,7 +21180,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 533.4 228.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 533.4 228.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 533.4 228.6 90)
 			(hide yes)
 			(show_name no)
@@ -20225,7 +21292,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1591"
+		(property "LCSC" "C1591"
+			(at 407.67 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 407.67 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 407.67 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -20419,6 +21508,28 @@
 				(justify bottom)
 			)
 		)
+		(property "JCSC" ""
+			(at 499.11 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 499.11 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e6243b9b-2090-433a-8a97-51eec996856b")
 		)
@@ -20584,7 +21695,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 359.41 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 359.41 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 359.41 256.54 90)
 			(hide yes)
 			(show_name no)
@@ -20674,7 +21807,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 298.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 298.45 90)
 			(hide yes)
 			(show_name no)
@@ -20765,6 +21920,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C76814"
+			(at 421.64 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 421.64 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 421.64 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61c646e3-aa5a-492b-9314-b18071998dc1")
 		)
@@ -20845,7 +22033,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 359.41 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 359.41 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 359.41 287.02 90)
 			(hide yes)
 			(show_name no)
@@ -20939,6 +22149,28 @@
 			)
 		)
 		(property "LCSC" "C70462"
+			(at 87.63 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 87.63 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 87.63 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21109,6 +22341,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 379.73 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 379.73 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c8187f1-bc7d-4801-9c0a-788aac646922")
 		)
@@ -21189,7 +22443,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 431.8 222.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 431.8 222.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 431.8 222.25 90)
 			(hide yes)
 			(show_name no)
@@ -21369,6 +22645,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 181.61 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 181.61 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f5bbe8e9-3cd3-45cd-83c3-658aea91dbb7")
 		)
@@ -21529,7 +22827,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C92361"
+		(property "LCSC" "C92361"
+			(at 187.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 187.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 187.96 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -21633,6 +22953,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 102.87 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 102.87 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "54bc42d0-1517-4a11-91ea-61cab28acba8")
 		)
@@ -21713,7 +23055,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C281775"
+		(property "LCSC" "C281775"
+			(at 383.54 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 383.54 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 383.54 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -21881,7 +23245,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 246.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 246.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -22051,7 +23437,7 @@
 				)
 			)
 		)
-		(property "JCSC" "C54531449"
+		(property "LCSC" "C209144"
 			(at 229.87 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -22152,6 +23538,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 181.61 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 181.61 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c05752fd-a390-495d-a74f-bcefc35e62c2")
 		)
@@ -22234,7 +23642,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C77177"
+		(property "LCSC" "C77177"
+			(at 374.65 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 374.65 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 374.65 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -22372,7 +23802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x11_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical"
 			(at 46.99 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -22395,6 +23825,28 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x11, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 46.99 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 46.99 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 46.99 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -22484,7 +23936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x02_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 60.96 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -22507,6 +23959,28 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 60.96 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 60.96 358.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 60.96 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -22602,7 +24076,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 443.23 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 443.23 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 443.23 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -22773,7 +24269,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1518204"
+		(property "LCSC" "C1518204"
+			(at 392.43 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 392.43 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 392.43 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -22863,7 +24381,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 533.4 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 533.4 264.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 533.4 264.16 90)
 			(hide yes)
 			(show_name no)
@@ -22955,7 +24495,7 @@
 				)
 			)
 		)
-		(property "JCSC" "C54531449"
+		(property "LCSC" "C209144"
 			(at 271.78 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -23045,7 +24585,29 @@
 				)
 			)
 		)
-		(property "LSCS" "C2907044"
+		(property "LCSC" "C2907044"
+			(at 76.2 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 76.2 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 76.2 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -23138,7 +24700,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C844918"
+		(property "LCSC" "C844918"
+			(at 516.89 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 516.89 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 516.89 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -23228,7 +24812,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 299.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 299.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 299.72 90)
 			(hide yes)
 			(show_name no)
@@ -23332,6 +24938,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 142.24 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 142.24 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a8b88434-373d-40e1-9b43-972ab29586c9")
 		)
@@ -23403,6 +25031,39 @@
 		)
 		(property "Description" "Ferrite bead"
 			(at 407.67 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76814"
+			(at 407.67 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 407.67 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 407.67 336.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23492,7 +25153,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 361.95 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 361.95 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 361.95 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -23596,6 +25279,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 533.4 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 533.4 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "416b91a1-e543-46f0-863c-626dc3ce154b")
 		)
@@ -23676,7 +25381,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C23140"
+		(property "LCSC" "C23140"
+			(at 280.67 354.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 280.67 354.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 280.67 354.33 90)
 			(hide yes)
 			(show_name no)
@@ -23768,7 +25495,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C29936"
+		(property "LCSC" "C29936"
+			(at 433.07 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 433.07 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 433.07 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -23850,6 +25599,39 @@
 		)
 		(property "Description" "Ferrite bead"
 			(at 350.52 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76814"
+			(at 350.52 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 350.52 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 350.52 256.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23941,7 +25723,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 387.35 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 387.35 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 387.35 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -24111,7 +25915,7 @@
 				)
 			)
 		)
-		(property "JCSC" "C54531449"
+		(property "LCSC" "C209144"
 			(at 271.78 335.28 0)
 			(hide yes)
 			(show_name no)
@@ -24202,7 +26006,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C23140"
+		(property "LCSC" "C23140"
+			(at 240.03 354.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 240.03 354.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 240.03 354.33 90)
 			(hide yes)
 			(show_name no)
@@ -24292,7 +26118,29 @@
 				)
 			)
 		)
-		(property "LCSC" "C6165189"
+		(property "LCSC" "C28326720"
+			(at 78.74 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 78.74 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 78.74 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -24385,7 +26233,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C106232"
+		(property "LCSC" "C106232"
+			(at 515.62 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 515.62 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 515.62 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -24478,7 +26348,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C106232"
+		(property "LCSC" "C106232"
+			(at 416.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 416.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 416.56 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -24571,7 +26463,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 152.4 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 152.4 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 152.4 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -24664,7 +26578,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 449.58 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 449.58 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 449.58 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -24835,7 +26771,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 156.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 156.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 156.21 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -25082,7 +27040,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 521.97 342.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 521.97 342.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 521.97 342.9 90)
 			(hide yes)
 			(show_name no)
@@ -25165,6 +27145,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 185.42 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 185.42 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 185.42 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -25481,6 +27483,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 548.64 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 548.64 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9ea3d86-747a-467f-afd4-a85b9133d73b")
 		)
@@ -25560,7 +27584,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -25898,6 +27944,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 40.64 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 40.64 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1cb80b59-6542-4214-ab10-41db1b4b4ea2")
 		)
@@ -25980,7 +28048,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C92361"
+		(property "LCSC" "C92361"
+			(at 187.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 187.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 187.96 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -26151,7 +28241,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 262.89 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 262.89 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 262.89 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -26244,7 +28356,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 163.83 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 163.83 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 163.83 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -26334,7 +28468,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 252.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 252.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -26424,7 +28580,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1591"
+		(property "LCSC" "C1591"
+			(at 128.27 365.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 128.27 365.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 128.27 365.76 90)
 			(hide yes)
 			(show_name no)
@@ -26514,7 +28692,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 220.98 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 220.98 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 220.98 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -26685,6 +28885,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 99.06 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 99.06 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "e7afcc41-ef6f-4d76-a10b-403acedd06d8")
 		)
@@ -26773,7 +28995,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 267.97 90)
 			(hide yes)
 			(show_name no)
@@ -26943,7 +29187,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C161327"
+		(property "LCSC" "C161327"
+			(at 445.77 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 445.77 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 445.77 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -27115,6 +29381,28 @@
 			)
 		)
 		(property "LCSC" "C70462"
+			(at 128.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 128.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -27363,7 +29651,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 246.38 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 246.38 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 246.38 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -27453,7 +29763,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 220.98 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 220.98 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 220.98 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -27703,7 +30035,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 160.02 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 160.02 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 160.02 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -27796,7 +30150,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C29936"
+		(property "LCSC" "C29936"
+			(at 365.76 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 365.76 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 365.76 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -27886,7 +30262,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1591"
+		(property "LCSC" "C1591"
+			(at 128.27 345.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 128.27 345.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 128.27 345.44 90)
 			(hide yes)
 			(show_name no)
@@ -27976,7 +30374,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 254 90)
 			(hide yes)
 			(show_name no)
@@ -28147,7 +30567,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 285.75 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 285.75 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 285.75 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -28237,7 +30679,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -28564,6 +31028,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 105.41 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 105.41 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 105.41 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "48e76a5b-6235-4aaf-81b4-061d1153d2a6")
 		)
@@ -28878,7 +31375,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 220.98 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 220.98 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 220.98 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -28968,7 +31487,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 229.87 90)
 			(hide yes)
 			(show_name no)
@@ -29059,7 +31600,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 106.68 335.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 106.68 335.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 106.68 335.28 90)
 			(hide yes)
 			(show_name no)
@@ -29149,7 +31712,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1591"
+		(property "LCSC" "C1591"
+			(at 528.32 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 528.32 190.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 528.32 190.5 90)
 			(hide yes)
 			(show_name no)
@@ -29242,7 +31827,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 251.46 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 251.46 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 251.46 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -29346,6 +31953,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 142.24 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 142.24 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c515ec61-f51b-4ebc-9cb9-06d24ec62de2")
 		)
@@ -29428,7 +32057,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 172.72 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 172.72 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 172.72 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -29599,7 +32250,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C29936"
+		(property "LCSC" "C29936"
+			(at 485.14 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 485.14 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 485.14 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -29691,7 +32364,7 @@
 				)
 			)
 		)
-		(property "JCSC" "C54531449"
+		(property "LCSC" "C209144"
 			(at 229.87 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -29781,7 +32454,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1591"
+		(property "LCSC" "C1591"
+			(at 400.05 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 400.05 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 400.05 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -29874,7 +32569,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C863710"
+		(property "LCSC" "C863710"
+			(at 190.5 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 190.5 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 190.5 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -30043,6 +32760,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 199.39 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 199.39 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "47b66951-45c8-4311-8ea8-cd46f93c029a")
 		)
@@ -30158,7 +32897,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C23185"
+		(property "LCSC" "C23185"
+			(at 147.32 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 147.32 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 147.32 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -30327,6 +33088,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C76814"
+			(at 421.64 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 421.64 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 421.64 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e42bdb95-63d1-402d-ab06-5f15da646c6f")
 		)
@@ -30406,7 +33200,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 292.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 292.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 292.1 90)
 			(hide yes)
 			(show_name no)
@@ -30653,7 +33469,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C1591"
+			(at 255.27 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 255.27 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 255.27 254 90)
 			(hide yes)
 			(show_name no)
@@ -30746,7 +33584,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 274.32 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 274.32 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 274.32 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -30839,6 +33699,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 369.57 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 369.57 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e0bdd7f-0555-406f-bf8c-897053ede59c")
 		)
@@ -30921,7 +33803,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C77177"
+		(property "LCSC" "C77177"
+			(at 421.64 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 421.64 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 421.64 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -31167,7 +34071,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1653"
+		(property "LCSC" "C1653"
+			(at 344.17 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 344.17 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 344.17 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -31260,7 +34186,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 497.84 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 497.84 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 497.84 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -31428,7 +34376,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C1591"
+		(property "LCSC" "C1591"
+			(at 528.32 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 528.32 180.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 528.32 180.34 90)
 			(hide yes)
 			(show_name no)
@@ -31833,7 +34803,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C29936"
+		(property "LCSC" "C29936"
+			(at 433.07 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 433.07 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 433.07 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -31926,7 +34918,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C2907002"
+		(property "LCSC" "C2907002"
+			(at 190.5 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 190.5 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 190.5 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -32095,7 +35109,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 370.84 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 370.84 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 370.84 336.55 90)
 			(hide yes)
 			(show_name no)
@@ -32188,7 +35224,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C77177"
+		(property "LCSC" "C77177"
+			(at 365.76 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 365.76 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 365.76 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -32281,7 +35339,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C3855387"
+		(property "LCSC" "C3855387"
+			(at 454.66 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 454.66 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 454.66 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -32374,7 +35454,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 156.21 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 156.21 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 156.21 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -32464,7 +35566,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -32555,7 +35679,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 360.68 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 360.68 223.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 360.68 223.52 90)
 			(hide yes)
 			(show_name no)
@@ -32659,6 +35805,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 142.24 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 142.24 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c121bb8a-6573-4c18-bd73-77a0e6930682")
 		)
@@ -32739,7 +35907,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C95177"
+		(property "LCSC" "C95177"
+			(at 429.26 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 429.26 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 429.26 287.02 90)
 			(hide yes)
 			(show_name no)
@@ -32908,7 +36098,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 533.4 255.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 533.4 255.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 533.4 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -32991,6 +36203,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 234.95 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C327424"
+			(at 234.95 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 234.95 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 234.95 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -33161,7 +36406,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C3855387"
+		(property "LCSC" "C3855387"
+			(at 389.89 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 389.89 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 389.89 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -33221,7 +36488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x06_P1.00mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 551.18 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -33244,6 +36511,28 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 551.18 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 551.18 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 551.18 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -33440,6 +36729,28 @@
 				)
 			)
 		)
+		(property "JCSC" ""
+			(at 93.98 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 93.98 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea325f27-57d3-463b-b243-42aee887a48a")
 		)
@@ -33522,7 +36833,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 156.21 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 156.21 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 156.21 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -33690,7 +37023,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 113.03 283.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 113.03 283.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 113.03 283.21 90)
 			(hide yes)
 			(show_name no)
@@ -33851,6 +37206,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 431.8 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 431.8 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 431.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -34082,7 +37459,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C23140"
+		(property "LCSC" "C23140"
+			(at 241.3 330.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 241.3 330.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 241.3 330.2 90)
 			(hide yes)
 			(show_name no)
@@ -34173,7 +37572,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 76.2 355.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 76.2 355.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 76.2 355.6 90)
 			(hide yes)
 			(show_name no)
@@ -34342,7 +37763,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C23140"
+		(property "LCSC" "C23140"
+			(at 280.67 330.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 280.67 330.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 280.67 330.2 90)
 			(hide yes)
 			(show_name no)
@@ -34903,7 +38346,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C60474"
+		(property "LCSC" "C60474"
+			(at 173.99 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 173.99 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 173.99 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -34993,7 +38458,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 63.5 269.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 63.5 269.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 63.5 269.24 90)
 			(hide yes)
 			(show_name no)
@@ -35086,6 +38573,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C327424"
+			(at 250.19 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 250.19 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
+			(at 250.19 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e512db55-e948-4275-b4b9-8c667f286d2e")
 		)
@@ -35165,7 +38685,29 @@
 				)
 			)
 		)
-		(property "JCSC" "C138002"
+		(property "LCSC" "C138002"
+			(at 533.4 246.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 533.4 246.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 533.4 246.38 90)
 			(hide yes)
 			(show_name no)
@@ -35248,6 +38790,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 275.59 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C327424"
+			(at 275.59 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" ""
+			(at 275.59 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LSCS" ""
 			(at 275.59 340.36 0)
 			(hide yes)
 			(show_name no)

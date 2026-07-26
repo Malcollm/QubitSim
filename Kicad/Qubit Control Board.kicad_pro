@@ -653,6 +653,12 @@
           "label": "LCSC",
           "name": "LCSC",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "JCSC",
+          "name": "JCSC",
+          "show": false
         }
       ],
       "filter_string": "",
