@@ -14831,6 +14831,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 486.41 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9617a52-18c4-4c39-8c6c-e7190d242489")
 		)
@@ -15063,6 +15074,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 55.88 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C116352"
 			(at 55.88 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -16510,6 +16532,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 129.54 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "08317f96-97b5-4fe8-ba25-05a350cf9b5f")
 		)
@@ -16829,6 +16862,17 @@
 				)
 			)
 		)
+		(property "LSCS" "C2907044"
+			(at 76.2 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd10c254-0d64-4cc6-a161-52b70ca1d8ba")
 		)
@@ -17070,6 +17114,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C116352"
+			(at 501.65 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d98d5ce-35db-442f-b7cd-4cf8c0c5b274")
 		)
@@ -17220,6 +17275,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 175.26 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 175.26 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -18377,6 +18443,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 181.61 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2933200"
+			(at 181.61 54.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19671,6 +19748,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 128.27 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f4d6b5cc-77e0-4532-9cf6-b08d5bc5cb91")
 		)
@@ -20498,6 +20586,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 87.63 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "737aad25-fa4d-4d38-8487-dfbc2ba0b569")
 		)
@@ -20896,6 +20995,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22821"
+			(at 181.61 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f5bbe8e9-3cd3-45cd-83c3-658aea91dbb7")
 		)
@@ -21128,6 +21238,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 102.87 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C116352"
 			(at 102.87 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21604,6 +21725,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 181.61 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2933200"
+			(at 181.61 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22451,6 +22583,17 @@
 				)
 			)
 		)
+		(property "LSCS" "C2907044"
+			(at 76.2 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "37d014bb-cf28-4637-ad2f-e1d399576a7c")
 		)
@@ -22694,6 +22837,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 142.24 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a8b88434-373d-40e1-9b43-972ab29586c9")
 		)
@@ -22926,6 +23080,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 533.4 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C70462"
 			(at 533.4 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -23577,6 +23742,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C6165189"
+			(at 78.74 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "20e12552-9fe6-47ce-8c87-978fea2c1894")
 		)
@@ -23823,6 +23999,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 152.4 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b867adb5-6641-413b-8e3c-8154714521c4")
 		)
@@ -24055,6 +24242,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 156.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 156.21 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -24678,6 +24876,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C116352"
+			(at 548.64 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f9ea3d86-747a-467f-afd4-a85b9133d73b")
 		)
@@ -25073,6 +25282,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 40.64 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1cb80b59-6542-4214-ab10-41db1b4b4ea2")
 		)
@@ -25315,6 +25535,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 262.89 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "58915ce2-c042-4a93-9e57-022b9719e6ba")
 		)
@@ -25387,6 +25618,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 163.83 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 163.83 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -25625,6 +25867,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 220.98 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
+			(at 220.98 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26201,6 +26454,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 128.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9632944f-808c-4fd1-9407-ed561e774b52")
 		)
@@ -26439,6 +26703,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 246.38 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "52bb2cf2-2142-4b3a-95a1-9e372524a030")
 		)
@@ -26509,6 +26784,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 220.98 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
+			(at 220.98 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26747,6 +27033,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 160.02 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 160.02 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -27147,6 +27444,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 285.75 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 285.75 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -27866,6 +28174,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 220.98 49.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f60e61b9-af9a-4190-b696-9e87664fe9af")
 		)
@@ -28016,6 +28335,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 106.68 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
+			(at 106.68 335.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28186,6 +28516,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 251.46 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "69e83482-da54-425c-a198-8c944eea26f4")
 		)
@@ -28268,6 +28609,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 142.24 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c515ec61-f51b-4ebc-9cb9-06d24ec62de2")
 		)
@@ -28340,6 +28692,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 172.72 356.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 172.72 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -29498,6 +29861,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 255.27 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c2073c5-6428-4431-b2b1-d47e2eae1c13")
 		)
@@ -29570,6 +29944,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 274.32 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 274.32 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -31098,6 +31483,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C60474"
+			(at 156.21 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d59a984d-72b9-46ea-9c4d-d613c5cfe128")
 		)
@@ -31329,6 +31725,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 142.24 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C70462"
 			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -32076,6 +32483,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C70462"
+			(at 93.98 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea325f27-57d3-463b-b243-42aee887a48a")
 		)
@@ -32148,6 +32566,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 156.21 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 156.21 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -33474,6 +33903,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 173.99 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 173.99 273.05 0)
 			(hide yes)
 			(show_name no)
