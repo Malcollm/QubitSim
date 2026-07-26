@@ -1605,6 +1605,16 @@
 		(path "/f43382e6-dd40-4280-a6d0-86788637a7ce")
 		(sheetname "/")
 		(sheetfile "Qubit Control Board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14" "15"
+					"16" "17" "18" "19" "20" "21" "22" "23" "24" "49" "48" "47" "46" "45"
+					"44" "43" "42" "41" "40" "39" "38" "37" "36" "35" "34" "33" "32" "31"
+					"30" "29" "28" "27" "26" "25"
+				)
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
@@ -28267,7 +28277,7 @@
 				)
 			)
 		)
-		(property "Value" "47p"
+		(property "Value" "470p"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a213e037-5a48-466d-b5f9-bc9ff48d03ad")
