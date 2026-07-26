@@ -17345,7 +17345,7 @@
 				)
 			)
 		)
-		(property "Value" "47p"
+		(property "Value" "470p"
 			(at 535.94 339.09 90)
 			(show_name no)
 			(do_not_autoplace no)
