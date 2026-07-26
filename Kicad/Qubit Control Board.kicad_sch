@@ -6,7 +6,7 @@
 	(paper "A2")
 	(title_block
 		(title "Qubit Control Board")
-		(date "2026-07-20")
+		(date "2026-07-26")
 	)
 	(lib_symbols
 		(symbol "AD9743BCPZ:AD9743BCPZ"
@@ -14924,6 +14924,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C77177"
+			(at 438.15 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92f09547-139f-4a12-abec-fa5468deaf12")
 		)
@@ -15253,6 +15264,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 533.4 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bf70852-adce-42cd-b0a0-77d6ef103f98")
 		)
@@ -15490,6 +15512,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 113.03 275.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d91908fa-6975-4d81-a52b-965e949d74a3")
 		)
@@ -15651,6 +15684,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C844918"
+			(at 521.97 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c86cfba4-54c2-42d8-b7c8-484d7d9beebb")
 		)
@@ -15721,6 +15765,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 113.03 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 113.03 290.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15912,6 +15967,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 113.03 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 113.03 245.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16180,6 +16246,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C29936"
+			(at 365.76 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc287e67-08f5-442c-9b52-2d90cc76f4d0")
 		)
@@ -16250,6 +16327,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 284.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16625,6 +16713,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C161327"
+			(at 377.19 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2de09e42-169e-4c40-a0e2-8fc58fd37ce8")
 		)
@@ -16696,6 +16795,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 429.26 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C95177"
+			(at 429.26 256.54 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16944,6 +17054,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 417.83 336.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C95177"
+			(at 417.83 336.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17454,6 +17575,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C85979"
+			(at 535.94 342.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e70e26ae-1268-42ac-b228-d1bddca501e8")
 		)
@@ -17611,6 +17743,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 63.5 261.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d067d879-f86b-4a25-aaf6-3a1f7b653fb8")
 		)
@@ -17681,6 +17824,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 113.03 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 113.03 260.35 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17885,6 +18039,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C3855387"
+			(at 455.93 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b522d4f9-80a7-4543-8984-a020476566e5")
 		)
@@ -17967,6 +18132,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C23185"
+			(at 147.32 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b55ae1e0-fa32-4564-a22b-e4b64e251da4")
 		)
@@ -18039,6 +18215,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 187.96 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C92361"
 			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18211,6 +18398,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C1518204"
+			(at 372.11 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7bdc5faa-8325-46b8-b2ab-d32e00ee1bd4")
 		)
@@ -18283,6 +18481,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 392.43 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C3855387"
 			(at 392.43 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -18620,6 +18829,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C844918"
+			(at 261.62 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e291138-3293-499d-88c3-5b615a25a1b4")
 		)
@@ -18692,6 +18912,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 508 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C844918"
 			(at 508 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -18862,6 +19093,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C161327"
+			(at 434.34 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27a2ef49-c75a-4336-b11c-832885d56291")
 		)
@@ -18934,6 +19176,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 378.46 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C161327"
 			(at 378.46 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -19174,6 +19427,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 379.73 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C77177"
 			(at 379.73 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -19505,6 +19769,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C281775"
+			(at 372.11 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9a641ec2-afe0-4ff2-9f29-8f5f154aa032")
 		)
@@ -19575,6 +19850,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 276.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 276.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19656,6 +19942,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 359.41 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C882580"
 			(at 359.41 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -19838,6 +20135,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 533.4 228.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cfea03a9-d15f-4d5b-ac30-349b951a3cf9")
 		)
@@ -19908,6 +20216,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 407.67 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C1591"
+			(at 407.67 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20265,6 +20584,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C95177"
+			(at 359.41 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "10258027-14fa-4240-b2ee-109b8313f0c1")
 		)
@@ -20335,6 +20665,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 113.03 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 113.03 298.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20495,6 +20836,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 359.41 287.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C95177"
+			(at 359.41 287.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20837,6 +21189,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C95177"
+			(at 431.8 222.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9010a7ae-962f-4b82-a313-4b750d4b7e4d")
 		)
@@ -21166,6 +21529,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C92361"
+			(at 187.96 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e6944465-8c47-4bd7-afb2-68936a00eae5")
 		)
@@ -21339,6 +21713,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C281775"
+			(at 383.54 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "80978eba-21e2-4a8a-9fb8-849f603bf79f")
 		)
@@ -21487,6 +21872,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 246.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21645,6 +22041,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 229.87 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C54531449"
 			(at 229.87 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -21817,6 +22224,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 374.65 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C77177"
 			(at 374.65 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -22184,6 +22602,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C161327"
+			(at 443.23 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d531801b-7866-45f6-a620-c772362a93e6")
 		)
@@ -22344,6 +22773,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C1518204"
+			(at 392.43 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61a4c121-8d3a-43d7-944a-b3eb9251ce32")
 		)
@@ -22414,6 +22854,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 533.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 533.4 264.16 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22494,6 +22945,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 271.78 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C54531449"
 			(at 271.78 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -22676,6 +23138,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C844918"
+			(at 516.89 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a6a2f0f-7d27-4155-a2d6-38ed00e5d100")
 		)
@@ -22746,6 +23219,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 299.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 299.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23008,6 +23492,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C95177"
+			(at 361.95 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc5e2ff0-9f38-40f3-847a-6daa7d674faa")
 		)
@@ -23181,6 +23676,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C23140"
+			(at 280.67 354.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b99dad5d-d6cf-4548-b9c6-1e9516272022")
 		)
@@ -23252,6 +23758,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 433.07 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C29936"
 			(at 433.07 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -23424,6 +23941,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C161327"
+			(at 387.35 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5018c9e6-75ed-42e6-8cb1-f18ca5afa60d")
 		)
@@ -23583,6 +24111,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C54531449"
+			(at 271.78 335.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c8093e3-5eee-42eb-b997-91f2139ed7b0")
 		)
@@ -23654,6 +24193,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 240.03 354.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C23140"
+			(at 240.03 354.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23835,6 +24385,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C106232"
+			(at 515.62 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f743708e-b47b-463e-9557-b61da3d2095c")
 		)
@@ -23907,6 +24468,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 416.56 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C106232"
 			(at 416.56 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -24082,6 +24654,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 449.58 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C161327"
 			(at 449.58 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -24490,6 +25073,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 521.97 342.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 521.97 342.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24966,6 +25560,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 113.03 237.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1525d25-ae08-4c7a-ad20-c5fe297290cc")
 		)
@@ -25375,6 +25980,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C92361"
+			(at 187.96 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b18043b1-c871-4909-9741-12e4d6593510")
 		)
@@ -25718,6 +26334,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 113.03 252.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2882bf2e-00bc-4fc8-9032-11937a0f977d")
 		)
@@ -25788,6 +26415,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 128.27 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C1591"
+			(at 128.27 365.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26135,6 +26773,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 113.03 267.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64b0e8f1-ec02-480a-8970-8fbb55187caa")
 		)
@@ -26284,6 +26933,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 445.77 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C161327"
 			(at 445.77 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -27136,6 +27796,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C29936"
+			(at 365.76 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8fc896bc-ea38-476b-9cd7-6bc8c665f3b3")
 		)
@@ -27215,6 +27886,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C1591"
+			(at 128.27 345.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85a7e943-e63c-4250-98b3-0f2e5b25ac93")
 		)
@@ -27285,6 +27967,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 254 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27535,6 +28228,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 238.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28264,6 +28968,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 113.03 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e23f19f3-1280-4b17-ae88-a9a22084bbe7")
 		)
@@ -28425,6 +29140,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 528.32 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C1591"
+			(at 528.32 190.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28873,6 +29599,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C29936"
+			(at 485.14 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af63d53b-6e83-40a9-9d30-b1ea5dafa144")
 		)
@@ -28944,6 +29681,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 229.87 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C54531449"
 			(at 229.87 334.01 0)
 			(hide yes)
 			(show_name no)
@@ -29033,6 +29781,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C1591"
+			(at 400.05 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e5358794-38f3-4f72-8599-fbd00f142fdc")
 		)
@@ -29105,6 +29864,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 190.5 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C863710"
 			(at 190.5 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -29388,6 +30158,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C23185"
+			(at 147.32 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bf0f398-8424-40c4-a7d8-153e41223eeb")
 		)
@@ -29616,6 +30397,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 63.5 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 63.5 292.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30129,6 +30921,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C77177"
+			(at 421.64 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1ef68fc-c1ad-44aa-84fb-7267a4c31e43")
 		)
@@ -30364,6 +31167,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C1653"
+			(at 344.17 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "39a15ff4-7ccb-4447-a905-cfb1cd4ecd03")
 		)
@@ -30436,6 +31250,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 497.84 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C60474"
 			(at 497.84 326.39 0)
 			(hide yes)
 			(show_name no)
@@ -30594,6 +31419,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 528.32 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C1591"
+			(at 528.32 180.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30997,6 +31833,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C29936"
+			(at 433.07 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de37b2a1-42b7-4730-9e5a-dfd07392e560")
 		)
@@ -31069,6 +31916,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 190.5 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C2907002"
 			(at 190.5 344.17 0)
 			(hide yes)
 			(show_name no)
@@ -31237,6 +32095,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C95177"
+			(at 370.84 336.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cfd1a91d-1d6a-4fe4-8736-91498ca09ccb")
 		)
@@ -31319,6 +32188,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C77177"
+			(at 365.76 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "26cda1f3-731d-4caf-8d39-d10df2344166")
 		)
@@ -31391,6 +32271,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 454.66 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C3855387"
 			(at 454.66 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -31573,6 +32464,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 63.5 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "840d9b0a-8965-417f-a908-f1965e1bd07f")
 		)
@@ -31644,6 +32546,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 360.68 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C95177"
+			(at 360.68 223.52 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31826,6 +32739,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C95177"
+			(at 429.26 287.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a573fdb-bbed-447e-bdc7-382ca035cff7")
 		)
@@ -31975,6 +32899,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 533.4 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 533.4 255.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32216,6 +33151,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 389.89 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C3855387"
 			(at 389.89 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -32744,6 +33690,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 113.03 283.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5662a32-8142-4d10-9eb6-56c2f69acb0e")
 		)
@@ -33125,6 +34082,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C23140"
+			(at 241.3 330.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "567fa9ca-0751-4eb9-af06-fc0b7d217fa8")
 		)
@@ -33196,6 +34164,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 76.2 355.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 76.2 355.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33354,6 +34333,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 280.67 330.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C23140"
+			(at 280.67 330.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34003,6 +34993,17 @@
 				)
 			)
 		)
+		(property "JCSC" "C138002"
+			(at 63.5 269.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab64c7d6-7ef1-4f50-86cc-8e74aae87582")
 		)
@@ -34155,6 +35156,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 533.4 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JCSC" "C138002"
+			(at 533.4 246.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
