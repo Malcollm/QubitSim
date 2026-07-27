@@ -23,7 +23,7 @@ class QubitSystem:
         self.apply_microwave_pulse(pulse_length, math.sqrt(I**2 + Q**2), math.atan2(Q, I))
 
     def rotate_anl(self, rot_phase, angle_phase):
-        if self.shape == "-":
+        if self.shape == "-":   # Uniform
             delta_rot_phase = rot_phase / self.stages
             for i in range(self.stages):
                 self.pulses_I[i] = (delta_rot_phase * math.cos(angle_phase)) / (self.k * self.stage_period)

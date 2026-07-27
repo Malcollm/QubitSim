@@ -14,13 +14,13 @@ CC2,0603,1,22p,C1653
 "CLDOS1, CLDOS2, CLDOS3",0402,3,470n,C92361
 CLF1,0402,1,270p,C882580
 "CLF2, CLF3",0402,2,4.7n,C1518204
-F1,1206,1,~,C6165189
+F1,1206,1,~,C28326720
 "FB1, FB2, FB3, FB4, FB5, FB6, FB7, FB8",0603,8,1k @100MHz,C76814
 J1,USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal,1,USB_C_Receptacle_PowerOnly_6P,
-J2,PinHeader_1x02_P1.00mm_Vertical,1,CLK_Pins,
-J3,PinHeader_1x11_P1.00mm_Vertical,1,Idata,
-J4,PinHeader_1x11_P1.00mm_Vertical,1,Qdata,
-J5,PinHeader_1x06_P1.00mm_Vertical,1,SPIdata,
+J2,PinHeader_1x02_P2.54mm_Vertical,1,CLK_Pins,
+J3,PinHeader_1x11_P2.54mm_Vertical,1,Idata,
+J4,PinHeader_1x11_P2.54mm_Vertical,1,Qdata,
+J5,PinHeader_1x06_P2.54mm_Vertical,1,SPIdata,
 J6,SMA_Molex_73251-1153_EdgeMount_Horizontal,1,SMA,
 "RAP1, RDM1, RDM2, RDM3, RDM4, RDM5, RDM6, RDM7, RDM8",0603,9,0R,C95177
 "RAP2, RAP3",0603,2,DNP,
