@@ -21,12 +21,16 @@
 
 
 module top(
-    input wire CLK12MHZ,
+    input wire CLK100MHZ,
     
     output wire [7:0] ja,
     output wire [7:0] jb,
     output wire [7:0] jc,
     output wire [7:0] jd
+    );
+    
+    iq_stage (
+        .clk(CLK100MHZ)
     );
     
 endmodule

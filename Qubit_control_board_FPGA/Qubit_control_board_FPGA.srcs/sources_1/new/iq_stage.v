@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 
-// Engineer: 
+// Engineer: Malcolm Mohr
 // 
 // Create Date: 08/10/2026 03:45:32 PM
 // Design Name: 
@@ -90,5 +90,7 @@ module iq_stage(
             read_addr <= 6'b0;
         end
     end
+    
+    always @(posedge clk) if (write_en && start) $display("VIOLATION: write_en/start overlap at %t", $time);
     
 endmodule
