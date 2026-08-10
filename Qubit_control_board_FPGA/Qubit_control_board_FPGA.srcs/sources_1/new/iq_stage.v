@@ -54,13 +54,13 @@ module iq_stage(
         if (write_en) begin
             if ((SCLK_last == 1'b0) && (SCLK == 1'b1)) begin
                 current_step <= current_step + 1;
-                if (current_step != 4'b1100) begin
+                if (current_step != 4'b1010) begin
                     current_data[current_step] <= MOSI;
                 end else begin
                     current_step <= 4'b0;
                     write_addr <= write_addr + 1;
                     if (~write_addr == 6'b0) begin
-                        iq_mode = ~iq_mode;
+                        iq_mode <= ~iq_mode;
                     end
                     if (iq_mode) begin
                         i_mem[write_addr] <= current_data;
@@ -76,7 +76,7 @@ module iq_stage(
         end
         
         if (start) begin
-            run = 1'b1;
+            run <= 1'b1;
         end
         
         if (run) begin
