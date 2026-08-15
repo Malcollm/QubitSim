@@ -1,0 +1,14 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\Users\malco\QubitProject\SuperconductingQubitControlBoard-clean\LTSpice\Draft1.net
+Start Time: Fri Aug 14 19:21:58 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.041 seconds.
+
+Files loaded:
+C:\Users\malco\QubitProject\SuperconductingQubitControlBoard-clean\LTSpice\Draft1.net
+
